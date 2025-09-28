@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta char
+    set="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Memory Card Game</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>Memory Card Game</h1>
+            <div class="controls">
+                <label for="difficulty">Difficulty:</label>
+                <select id="difficulty">
+                    <option value="4">4x4</option>
+                    <option value="6">6x6</option>
+                    <option value="8">8x8</option>
+                </select>
+
+                <label for="theme">Theme:</label>
+                <select id="theme">
+                    <option value="animals">Animals</option>
+                    <option value="colors">Colors</option>
+                    <option value="symbols">Symbols</option>
+                </select>
+
+                <button id="restartBtn">Restart</button>
+            </div>
+        </header>
+
+        <section class="stats">
+            <span>Moves: <span id="moves">0</span></span>
+            <span>Time: <span id="timer">00:00</span></span>
+            <span>High Score: <span id="highscore">--</span></span>
+        </section>
+
+        <section id="gameBoard" class="game-board"></section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
